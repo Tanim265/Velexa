@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b238f">
+<title>VELEXA — Your World, Your Choice</title>
+<style>
+:root{--purple:#4b238f;--deep:#28134f;--lav:#f4effc;--ink:#201a2b;--muted:#766e82;--line:#ece7f2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.top{background:var(--deep);color:#fff;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:15px 22px;display:flex;align-items:center;gap:24px}
+.brand{font-size:25px;font-weight:900;letter-spacing:2px;color:var(--purple);white-space:nowrap}
+.brand small{display:block;font-size:9px;letter-spacing:2.1px;color:var(--muted);font-weight:600;margin-top:2px}
+.search{flex:1;display:flex;background:#f7f5fa;border:1px solid var(--line);border-radius:30px;padding:10px 15px;gap:8px}
+.search input{border:0;outline:0;background:transparent;width:100%;font-size:14px}
+.navlinks{display:flex;gap:17px;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--purple)}
+.hero{max-width:1160px;margin:26px auto 0;padding:0 22px}
+.hero-inner{background:linear-gradient(115deg,#28134f,#5b32a0 65%,#8c6ac2);border-radius:24px;min-height:300px;padding:48px 52px;color:#fff;display:flex;align-items:center;overflow:hidden;position:relative}
+.hero-inner:after{content:"V";position:absolute;right:8%;top:-80px;font-size:390px;font-weight:900;color:#ffffff12;line-height:1}
+.hero-copy{position:relative;z-index:1;max-width:540px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800;color:#dfd0ff}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:14px 0}.hero p{color:#eee7fb;line-height:1.7;max-width:470px;font-size:15px}
+.cta{display:inline-block;background:#fff;color:var(--purple);font-weight:800;padding:13px 21px;border-radius:30px;margin-top:12px;font-size:13px}
+.section{max-width:1160px;margin:44px auto;padding:0 22px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px}
+h2{font-size:25px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:7px}
+.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cat{background:var(--lav);border:1px solid #eee7f7;border-radius:16px;text-align:center;padding:20px 8px;font-size:12px;font-weight:800;transition:.2s}
+.cat:hover{transform:translateY(-3px);background:#eee5fb}.cat .emoji{display:block;font-size:27px;margin-bottom:9px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:22px;font-size:12px;font-weight:700;cursor:pointer}.filter.active,.filter:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.product{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:#fff;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:0 10px 25px #24113a12}
+.product-art{height:165px;background:linear-gradient(135deg,#f4effc,#e9e0f7);display:grid;place-items:center;font-size:58px}
+.product-info{padding:14px}.tag{font-size:10px;color:var(--purple);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.product h3{font-size:14px;margin:7px 0 5px}.desc{font-size:11px;color:var(--muted);min-height:30px;line-height:1.45}
+.price{font-weight:900;margin:11px 0 12px;font-size:15px}.price span{font-size:10px;color:var(--muted);font-weight:500}
+.order{display:block;text-align:center;background:var(--purple);color:#fff;padding:10px;border-radius:9px;font-size:12px;font-weight:800}
+.note{background:#fff8e8;border:1px solid #f4e4bc;color:#71531b;border-radius:12px;padding:13px 15px;font-size:12px;line-height:1.6;margin-top:18px}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.benefit{padding:20px;border:1px solid var(--line);border-radius:15px}.benefit b{display:block;margin:8px 0;font-size:14px}.benefit p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+footer{background:#211139;color:#fff;margin-top:55px;padding:35px 22px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#c9bed8;font-size:12px;line-height:1.7}.foot strong{letter-spacing:2px;font-size:21px}
+@media(max-width:760px){.nav{flex-wrap:wrap;gap:12px}.search{order:3;flex-basis:100%}.navlinks{margin-left:auto}.hero-inner{padding:34px 25px;min-height:280px}.categories{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.product-art{height:130px}.benefits{grid-template-columns:1fr}.section{margin:34px auto}}
+@media(max-width:390px){.navlinks{gap:10px;font-size:11px}.brand{font-size:22px}.grid{grid-template-columns:1fr 1fr}.product-art{height:110px}}
+</style>
+</head>
+<body>
+<div class="top">WELCOME TO VELEXA · YOUR WORLD, YOUR CHOICE</div>
+<header><nav class="nav">
+  <a class="brand" href="#">VELEXA<small>YOUR WORLD, YOUR CHOICE</small></a>
+  <label class="search">⌕ <input id="search" placeholder="Search products..." aria-label="Search products"></label>
+  <div class="navlinks"><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero"><div class="hero-inner"><div class="hero-copy">
+  <div class="eyebrow">Discover · Explore · Elevate</div>
+  <h1>Find what fits<br>your world.</h1>
+  <p>Explore everyday essentials, useful gadgets, personal style and more — all in one place.</p>
+  <a class="cta" href="#products">EXPLORE THE STORE →</a>
+</div></div></section>
+<section class="section" id="categories"><div class="section-head"><div><h2>Shop by category</h2><div class="sub">A little something for every part of your day.</div></div></div>
+<div class="categories">
+  <a class="cat" href="#products" data-cat="Electronics"><span class="emoji">🎧</span>Electronics</a>
+  <a class="cat" href="#products" data-cat="Fashion"><span class="emoji">👕</span>Fashion</a>
+  <a class="cat" href="#products" data-cat="Beauty"><span class="emoji">✨</span>Beauty</a>
+  <a class="cat" href="#products" data-cat="Home"><span class="emoji">🏠</span>Home & Kitchen</a>
+  <a class="cat" href="#products" data-cat="Accessories"><span class="emoji">👜</span>Accessories</a>
+  <a class="cat" href="#products" data-cat="Lifestyle"><span class="emoji">🌿</span>Lifestyle</a>
+</div></section>
+<section class="section" id="products">
+ <div class="section-head"><div><h2>Featured picks</h2><div class="sub">Sample display items — replace with verified supplier products and real prices.</div></div></div>
+ <div class="filters" id="filters">
+  <button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Electronics">Electronics</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Beauty">Beauty</button><button class="filter" data-filter="Home">Home</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Lifestyle">Lifestyle</button>
+ </div>
+ <div class="grid" id="grid" style="margin-top:16px">
+  <article class="product" data-category="Electronics" data-name="Wireless earbuds"><div class="product-art">🎧</div><div class="product-info"><div class="tag">Electronics</div><h3>Wireless Earbuds</h3><div class="desc">Sample listing — add verified product details.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Fashion" data-name="Everyday t-shirt"><div class="product-art">👕</div><div class="product-info"><div class="tag">Fashion</div><h3>Everyday T-Shirt</h3><div class="desc">Sample listing — add sizes, fabric and colors.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Beauty" data-name="Personal care set"><div class="product-art">🧴</div><div class="product-info"><div class="tag">Beauty</div><h3>Personal Care Set</h3><div class="desc">Sample listing — verify ingredients and claims.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Home" data-name="Kitchen organiser"><div class="product-art">🍽️</div><div class="product-info"><div class="tag">Home & Kitchen</div><h3>Kitchen Organiser</h3><div class="desc">Sample listing — add dimensions and material.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Accessories" data-name="Daily carry bag"><div class="product-art">👜</div><div class="product-info"><div class="tag">Accessories</div><h3>Daily Carry Bag</h3><div class="desc">Sample listing — add photos and specifications.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Lifestyle" data-name="Reusable bottle"><div class="product-art">🧴</div><div class="product-info"><div class="tag">Lifestyle</div><h3>Reusable Bottle</h3><div class="desc">Sample listing — confirm capacity and quality.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Electronics" data-name="Phone stand"><div class="product-art">📱</div><div class="product-info"><div class="tag">Electronics</div><h3>Adjustable Phone Stand</h3><div class="desc">Sample listing — verify compatibility and build.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+  <article class="product" data-category="Home" data-name="Storage organiser"><div class="product-art">🧺</div><div class="product-info"><div class="tag">Home & Kitchen</div><h3>Storage Organiser</h3><div class="desc">Sample listing — add dimensions and photos.</div><div class="price">Price to be confirmed</div><a class="order" href="#contact">Ask about this item</a></div></article>
+ </div>
+ <div class="note"><b>Store setup note:</b> These are demo product cards, not live inventory. Do not accept payment or promise delivery until supplier stock, final price, delivery charge, COD availability and return terms are confirmed.</div>
+</section>
+<section class="section"><div class="section-head"><div><h2>Shopping made simple</h2><div class="sub">Clear information builds customer confidence.</div></div></div>
+<div class="benefits"><div class="benefit">🚚<b>Delivery information</b><p>Delivery areas, charges and estimated times will be shown once confirmed with the supplier/courier.</p></div><div class="benefit">💵<b>Cash on Delivery</b><p>COD availability will be confirmed per product and delivery location before orders are accepted.</p></div><div class="benefit">💬<b>Customer support</b><p>Contact VELEXA to ask about product details, availability and order updates.</p></div></div></section>
+<section class="section" id="contact"><div class="section-head"><div><h2>Contact VELEXA</h2><div class="sub">Add your business WhatsApp number and email before publishing to customers.</div></div></div>
+<div class="note">WhatsApp ordering is not active yet because the business number has not been added. Once you provide the number, the order buttons can be connected.</div>
+</section>
+</main>
+<footer><div class="foot"><div><strong>VELEXA</strong><p>Your World, Your Choice.<br>Multi-category online store.</p></div><div><b>Customer care</b><p>WhatsApp: To be added<br>Email: To be added<br>Bangladesh</p></div><div><b>Important</b><p>Product listings, delivery and COD terms<br>must be verified before launch.</p></div></div></footer>
+<script>
+const cards=[...document.querySelectorAll('.product')];
+const filters=[...document.querySelectorAll('.filter')];
+let active='All';
+function apply(){const q=document.querySelector('#search').value.toLowerCase();cards.forEach(c=>{const ok=(active==='All'||c.dataset.category===active)&&c.dataset.name.toLowerCase().includes(q);c.style.display=ok?'':'none'})}
+filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.classList.toggle('active',x===b));apply()}));
+document.querySelector('#search').addEventListener('input',apply);
+document.querySelectorAll('.cat').forEach(a=>a.addEventListener('click',()=>{active=a.dataset.cat;filters.forEach(x=>x.classList.toggle('active',x.dataset.filter===active));apply()}));
+</script>
+</body></html>
